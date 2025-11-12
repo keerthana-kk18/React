@@ -1,0 +1,40 @@
+.c{
+    width: 200px;
+    height: 200px;
+
+}
+.a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 100px 50px;
+}
+
+.btn{
+   background-color: black;
+   color: white;
+   width: 200px;
+   height: 40px;
+   font-size: larger;
+   border-radius: 8px;
+   margin-top: 10px;
+
+
+}
+.gh{
+    color: orange;
+    width: 30px;
+    font-size: 20px;
+}
+.card {
+  width: 250px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+   box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  background-color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease;
+ }
+ 
